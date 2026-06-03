@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Inventario de Tienda de Alimentos</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>Inventario de Tienda de Alimentos</h1>
+
+<h2>Registro de Usuarios</h2>
+
+<input id="regUser" type="text" placeholder="Usuario">
+<input id="regPass" type="password" placeholder="Contraseña">
+
+<button onclick="registrar()">Registrar</button>
+
+<hr>
+
+<h2>Inicio de Sesión</h2>
+
+<input id="loginUser" type="text" placeholder="Usuario">
+<input id="loginPass" type="password" placeholder="Contraseña">
+
+<button onclick="login()">Ingresar</button>
+
+<p id="mensaje"></p>
+
+<hr>
+
+<h2>Agregar Producto</h2>
+
+<input id="nombre" type="text" placeholder="Nombre">
+<input id="cantidad" type="number" placeholder="Cantidad">
+<input id="precio" type="number" placeholder="Precio">
+
+<button onclick="agregarProducto()">Guardar</button>
+
+<hr>
+
+<h2>Inventario</h2>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Nombre</th>
+            <th>Cantidad</th>
+            <th>Precio</th>
+            <th>Acciones</th>
+        </tr>
+    </thead>
+
+    <tbody id="tabla"></tbody>
+
+</table>
+
+<script src="script.js"></script>
+
+</body>
+</html>
